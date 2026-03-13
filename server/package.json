@@ -1,0 +1,16 @@
+{
+  "name": "card-server",
+  "version": "1.0.0",
+  "description": "card 仓库后端服务",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node src/index.js",
+    "start": "node build/index.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
